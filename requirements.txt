@@ -1,0 +1,6 @@
+customtkinter>=5.2
+numpy
+scipy
+sounddevice
+soundfile
+torch
