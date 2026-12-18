@@ -30,6 +30,11 @@ The project contains everything needed for the experiment in one desktop app:
 | 🧠 | **Train** | Train a convolutional neural network and get an *honest* accuracy on recordings it has never heard. |
 | 🎯 | **Detect** | Type on a keyboard that is **not even connected** – KeyTap listens and shows what you typed, live or from a recording. |
 
+<p align="center">
+  <img src="docs/images/screenshots/detect-live.png" width="90%" alt="KeyTap detecting typed digits live">
+  <br><sub><i>Live detection: the keyboard is not connected – KeyTap heard “22368” and got all five digits right.</i></sub>
+</p>
+
 ## Results
 
 With **994 keystrokes** from **4 recording sessions** (≈ 100 per digit), the model
@@ -44,6 +49,27 @@ Guessing randomly would give 10 %.
 Almost all mistakes are **neighbouring keys** (5 ↔ 6, 8 ↔ 9, 1 ↔ 2): keys that are
 close together sound alike. If only predictions with at least 60 % confidence are
 shown, **97.5 %** of them are correct. → [Detailed results](docs/results.md)
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/screenshots/record.png" alt="Record page"></td>
+    <td width="50%"><img src="docs/images/screenshots/dataset.png" alt="Dataset page"></td>
+  </tr>
+  <tr>
+    <td><b>Record</b> – type digits while KeyTap records; every keystroke becomes a labelled training clip.</td>
+    <td><b>Dataset</b> – clips per digit and all recording sessions at a glance.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/screenshots/train.png" alt="Train page"></td>
+    <td width="50%"><img src="docs/images/screenshots/detect-file.png" alt="Detect page, recording / file mode"></td>
+  </tr>
+  <tr>
+    <td><b>Train</b> – learning curve, honest accuracy, confusion matrix and confidence table.</td>
+    <td><b>Detect · recording / file</b> – zoomable waveform: listen to single keystrokes, delete false detections, add missed ones.</td>
+  </tr>
+</table>
 
 ## How it works
 

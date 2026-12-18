@@ -55,6 +55,9 @@ clips you have and whether a model is ready.
 
 ## 3. Record
 
+![Record page](images/screenshots/record.png)
+
+
 Collects training data.
 
 1. Choose your microphone and press **Start recording**.
@@ -88,6 +91,9 @@ cut again later with different settings.
 
 ## 4. Dataset
 
+![Dataset page](images/screenshots/dataset.png)
+
+
 - **Clips per digit** with the goal of 100 each; the weakest digit is highlighted.
 - **Sessions table**: date, length, number of key presses and how many became usable clips.
 - **Re-cut all sessions**: cut the raw recordings again with new detection settings –
@@ -95,6 +101,9 @@ cut again later with different settings.
 - **Open data folder** opens `data/` in the file manager.
 
 ## 5. Train
+
+![Train page](images/screenshots/train.png)
+
 
 Press **Start training**. Training runs in the background and shows the learning curve live.
 
@@ -124,6 +133,9 @@ Tests the model. Choose the mode at the top right.
 
 ### Live mode
 
+![Detect page, live mode](images/screenshots/detect-live.png)
+
+
 Press **Start listening** and type digits – the keyboard does not have to be connected.
 
 - Only **confident** keystrokes appear in the app.
@@ -138,6 +150,9 @@ Press **Start listening** and type digits – the keyboard does not have to be c
   **Edit this recording →** opens it in recording/file mode.
 
 ### Recording / file mode
+
+![Detect page, recording / file mode](images/screenshots/detect-file.png)
+
 
 Press **Record** (and stop when done) or **Open audio file …** (WAV, FLAC, OGG, MP3).
 Every detected keystroke appears as a marker on a zoomable waveform.
